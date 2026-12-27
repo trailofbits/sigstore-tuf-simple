@@ -4,10 +4,10 @@ go 1.25.5
 
 require (
 	github.com/sigstore/protobuf-specs v0.5.1
-	github.com/sigstore/rekor-tiles v0.1.7-0.20250624231741-98cd4a77300f
+	github.com/sigstore/rekor-tiles v0.1.11
 	github.com/sigstore/sigstore v1.10.8
 	github.com/sigstore/sigstore-go v1.2.1
-	github.com/theupdateframework/go-tuf/v2 v2.4.2-0.20260407074541-7e8f69f906ef
+	github.com/theupdateframework/go-tuf/v2 v2.4.2
 )
 
 require (
